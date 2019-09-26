@@ -32,5 +32,7 @@ Calculate and show the Sortino and Sharpe ratios which measure portfolio risk.
 
 ### Contact Information
 Ansel Noe
+
 Arn1075@rit.edu
+
 202-415-5887
