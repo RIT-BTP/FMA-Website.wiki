@@ -1,6 +1,6 @@
 Guidelines (from Syllabus)
 a.	The group will need to develop a short (1-2 page single spaced) Vision document describing the system.  
-b.	What is the product?  Who will use it?  How will they use it?  
+b.	What is the product?  Who will use it?  How will they use it?  h
 
 ### Project Overview
 We are creating a website for FMA (Financial Management Association) to view, display, and track their portfolio. The site will track the value of their stocks and provide analytical charts and graphs. Summary information about the portfolio will also be available on the website for the general public to view and learn about the club. 
